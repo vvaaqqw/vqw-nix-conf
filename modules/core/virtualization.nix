@@ -43,8 +43,18 @@
       # Required for containers under podman-compose to be able to talk to each other.
       defaultNetwork.settings.dns_enabled = true;
     };
-    docker ={
+    docker = {
       enable = true;
+      daemon.settings = {
+        experimental = true;
+        registry-mirrors = [
+          "https://docker.mirrors.ustc.edu.cn/"
+          "https://docker.m.daocloud.io"
+        ];
+      };
+      extraPackages = with pkgs; [
+        docker-compose
+      ];
     };
   };
 }
