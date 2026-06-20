@@ -172,6 +172,19 @@
       # python
       piv = "python -m venv .venv";
       psv = "source .venv/bin/activate";
+      # proxy
+      prox = "proxychains4 -f /etc/nixos/misc/prx.conf";
+      setproxhome = ''
+        export http_proxy="http://127.0.0.1:7890"
+        export HTTP_PROXY="http://127.0.0.1:7890"
+        export https_proxy="http://127.0.0.1:7890"
+        export HTTPS_PROXY="http://127.0.0.1:7890"
+        echo "🚀 代理已启用: http://127.0.0.1:7890"
+      '';
+     unsetproxhome = ''
+        unset http_proxy HTTP_PROXY https_proxy HTTPS_PROXY
+        echo "🛑 代理已关闭"
+      '';
     };
   };
 

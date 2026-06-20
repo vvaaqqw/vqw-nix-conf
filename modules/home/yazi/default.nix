@@ -13,7 +13,6 @@
   #   hash = "sha256-LWN0riaUazQl3llTNNUMktG+7GLAHaG/IxNj1gFhDRE=";
   # };
 in {
-  home.file.".config/yazi/plugins/smart-paste.yazi/main.lua".source = ./plugins/smart-paste-init.lua;
   home.file.".config/yazi/plugins/arrow.yazi/main.lua".source = ./plugins/arrow-init.lua;
   # config
   home.file = {
@@ -45,6 +44,7 @@ in {
       max-preview = "${yazi-plugins}/max-preview.yazi";
       smart-enter = "${yazi-plugins}/smart-enter.yazi";
       smart-filter = "${yazi-plugins}/smart-filter.yazi";
+      smart-paste =  "${yazi-plugins}/smart-paste.yazi";
       hide-preview = "${yazi-plugins}/hide-preview.yazi";
       jump-to-char = "${yazi-plugins}/jump-to-char.yazi";
       git = "${yazi-plugins}/git.yazi";
