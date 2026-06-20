@@ -45,6 +45,28 @@ show = true
 showTranslation = true
 # 歌词显示时间的全局偏移量（毫秒）
 offset = 0
+# 忽略歌词解析错误
+skipParseErr = false
+# YRC 歌词渲染模式（仅对逐字歌词有效）
+# 可选: "simple"(简单，默认), "smooth"(平滑), "wave"(波浪), "glow"(发光)
+renderMode = "wave"
+
+# 封面图显示设置（需要支持Kitty图形协议的终端，如Kitty、WezTerm、Ghostty等）
+[main.lyric.cover]
+# 是否显示封面图
+show = true
+# 封面图宽度占窗口宽度的比例（取值范围 0.1-0.8，默认 0.3）
+widthRatio = 0.1
+# 封面图圆角半径百分比（取值范围 0-100，默认 8 即 8%，0 则关闭，越大越圆）
+cornerRadius = 8
+# 是否启用旋转封面（需要更高的帧率支持平滑效果）
+spin = false
+# Kitty图形协议不支持角度变化目前只能以动画呈现，合成动画需要更高的CPU性能
+# 旋转封面帧率（取值范围 1-60，默认 30，更高帧率更流畅但消耗更多CPU）
+spinFPS = 30
+# 旋转一圈的时长（秒，取值范围 1-30，默认 6）
+# 时长和帧率挂钩：60fps*6s=360帧，30fps*6s=180帧，30fps*12s=360帧
+spinDuration = 6
 
 # Go性能分析工具pprof的相关设置
 [main.pprof]
@@ -114,8 +136,12 @@ limit = 0
 engine = "beep"
 # 允许的最大连续失败重试次数
 maxPlayErrCount = 3
+# 期望的歌曲音质
+# 可选: "standard", "exhigh", "higher", "lossless", "hires",
+#       "jyeffect"(高清环绕声), "sky"(沉浸环绕声), "jymaster"(超清母带)
+songLevel = "hires"
 # 是否获取并显示歌单下的所有歌曲
-showAllSongsOfPlaylist = false
+showAllSongsOfPlaylist = true
 
 # `beep` 引擎专属配置
 [player.beep]
@@ -193,3 +219,30 @@ skipDjRadio = false
 # 是否使用应用内置的默认快捷键作为基础
 useDefaultKeyBindings = true
 
+# 全局快捷键，即使应用在后台也能响应
+# 格式: "快捷键组合" = "功能名"
+# 功能名列表请参考项目文档
+[keybindings.global]
+# "ctrl+shift+space" = "toggle"
+
+# 应用内快捷键
+# 格式: "功能名" = ["按键1", "按键2", ...]
+[keybindings.app]
+help = ["?", "？"]
+pageUp = ["ctrl+u", "pgup"]
+pageDown = ["ctrl+d", "pgdown"]
+playOrToggle = ["space"]        # 空格
+toggle = []                     # 空数组表示取消此功能的快捷键
+previous = ["[", "【"]
+next = ["]", "】"]
+backwardFiveSec = ["X"]
+backwardOneSec = ["x"]
+forwardFiveSec = ["v"]
+forwardTenSec = ["V"]
+downVolume = ["-", "−", "ー"]
+upVolume = ["=", "＝"]
+switchPlayMode = ["p"]
+intelligence = ["P"]
+clearSongCache = ["u", "U"]
+logout = ["W"]
+curPlaylist = ["c", "C"]
