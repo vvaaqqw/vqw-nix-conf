@@ -1,8 +1,9 @@
 {pkgs, ...}: {
+  imports = [
+    (import ./commonapps-cli.nix)
+  ];
+
   home.packages = with pkgs; [
-    openssl
-    aria2
-    ranger
     wpsoffice-cn
     thunderbird
     # evolution #gtk e-mail client

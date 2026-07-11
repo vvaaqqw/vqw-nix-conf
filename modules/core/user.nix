@@ -24,6 +24,11 @@
           ./../home/default.leshy.nix
           inputs.nixvim.homeModules.nixvim
         ]
+        else if (host == "wsl")
+        then [
+          ./../home/default.wsl.nix
+          inputs.nixvim.homeModules.nixvim
+        ]
         else [
           ./../home
           inputs.nixvim.homeModules.nixvim

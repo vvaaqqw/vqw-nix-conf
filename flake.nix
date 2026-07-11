@@ -39,6 +39,11 @@
       url = "github:gvolpe/niri-scratchpad";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    nixos-wsl = {
+      url = "github:nix-community/NixOS-WSL/main";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # hyprland = {
     #   type = "git";
     #   url = "https://github.com/hyprwm/Hyprland";
@@ -75,6 +80,7 @@
     nur,
     nixos-hardware,
     nix-flatpak,
+    nixos-wsl,
     fenix,
     # vicinae,
     ...
@@ -111,6 +117,23 @@
     mylib = import ./lib {lib = pkgs.lib;};
   in {
     nixosConfigurations = {
+      wsl = nixpkgs.lib.nixosSystem {
+        inherit system;
+        modules = [
+          nixos-wsl.nixosModules.default
+          {
+            wsl.enable = true;
+            wsl.defaultUser = "${username}";
+          }
+          (import ./hosts/wsl)
+          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default];}
+          nur.modules.nixos.default
+        ];
+        specialArgs = {
+          host = "wsl";
+          inherit self inputs username lib mylib generated;
+        };
+      };
       leshy = nixpkgs.lib.nixosSystem {
         inherit system;
         modules = [
