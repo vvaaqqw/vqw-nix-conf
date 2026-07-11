@@ -1,3 +1,9 @@
+# If you don't have flakes enabled globally, enter the dev shell first with:
+# nix shell nixpkgs#git --extra-experimental-features nix-command --extra-experimental-features flakes -c nix develop --extra-experimental-features nix-command --extra-experimental-features flak
+es
+default:
+	@just --list
+
 boot:
 	@nh os boot
 
@@ -5,12 +11,11 @@ check:
 	@nix flake check
 
 update:
+	@cd nvfpkgs && nix develop . -c nvfetcher
 	@nix flake update
-	@cd nvfpkgs && nix run nixpkgs#nvfetcher
 
-# Run nvfetcher without requiring it to be installed in the current profile
 nvfetcher:
-	@cd nvfpkgs && nix run nixpkgs#nvfetcher
+	@cd nvfpkgs && nix develop . -c nvfetcher
 
 history:
 	@nix profile history --profile /nix/var/nix/profiles/system

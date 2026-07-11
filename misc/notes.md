@@ -99,11 +99,11 @@ just wsl-rollback     # nixos-rebuild switch --rollback
 just validate-wsl     # nix flake check + build .#wsl + build .#ghostrace
 just validate-ghostrace
 just validate-leshy
-just nvfetcher        # cd nvfpkgs && nix run nixpkgs#nvfetcher
-just update           # nix flake update + nvfetcher (via nix run)
+just nvfetcher        # cd nvfpkgs && nix develop . -c nvfetcher
+just update           # nvfetcher + nix flake update
 ```
 
-> `nvfetcher` 和 `update` 使用 `nix run nixpkgs#nvfetcher`，不需要 `nvfetcher` 预先安装在 PATH 中，WSL 第一次 switch 前也能用。
+> `nvfetcher` 和 `update` 使用 `nix develop . -c nvfetcher`，不需要 `nvfetcher` 预先安装在 PATH 中，WSL 第一次 switch 前也能用。如果尚未启用 flakes，先执行 Justfile 顶部注释里的 `nix develop --extra-experimental-features nix-command --extra-experimental-features flakes`。
 
 ### 5.4 网络
 

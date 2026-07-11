@@ -175,8 +175,11 @@
     };
 
     # 用来nix develop，在一台新电脑上配置的时候用得到
+    # nix shell nixpkgs#git --extra-experimental-features nix-command --extra-experimental-features flakes -c nix develop --extra-experimental-features nix-command --extra-experimental-features flakes
+
     devShells.${pkgs.stdenv.hostPlatform.system}.default = pkgs.mkShell {
       packages = with pkgs; [
+        git
         just
         neovim
         helix
