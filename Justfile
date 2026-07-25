@@ -1,6 +1,5 @@
 # If you don't have flakes enabled globally, enter the dev shell first with:
 # nix shell nixpkgs#git --extra-experimental-features nix-command --extra-experimental-features flakes -c nix develop --extra-experimental-features nix-command --extra-experimental-features flak
-es
 default:
 	@just --list
 
