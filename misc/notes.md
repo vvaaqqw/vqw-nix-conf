@@ -85,7 +85,8 @@ sudo nixos-rebuild switch --flake /etc/nixos#wsl
 - **所有 host 共用的 CLI 工具**：
   - `commonsft-cli.nix`：包含 `nvfetcher`、`just`、`nurl`、`cachix`、`htop`、`unar`、`gocryptfs` 等
   - `commonapps-cli.nix`：包含 `openssl`、`aria2`、`ranger`
-  - WSL 也会导入这两个 CLI 模块。
+  - `packages-cli.nix`：包含 `ripgrep`、`eza`、`fd`、`lazygit`、`gcc`、`python3`、`alejandra` 等
+  - WSL 也会导入这三个 CLI 模块。
 - **WSL 入口**：`hosts/wsl/default.nix` 只导入 `modules/core`，不导入 `hardware-configuration.nix`。
 - **Home 配置**：WSL 使用 `modules/home/default.wsl.nix`，只包含 CLI / 终端 / 开发工具，不包含 Niri/Hyprland/Waybar/Swaylock/FCITX5 等桌面模块。
 

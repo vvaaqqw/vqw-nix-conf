@@ -1,0 +1,14 @@
+# Enforce LF line endings for all text files used by Nix / home-manager
+*.nix text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.conf text eol=lf
+*.sh text eol=lf
+*.kdl text eol=lf
+*.css text eol=lf
+*.lua text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+Justfile text eol=lf

@@ -23,5 +23,6 @@
     (import ./direnv.nix)
     (import ./starship.nix)
     (import ./commonapps-cli.nix)
+    (import ./packages-cli.nix)
   ];
 }
