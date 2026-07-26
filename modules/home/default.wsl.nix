@@ -24,5 +24,6 @@
     (import ./starship.nix)
     (import ./commonapps-cli.nix)
     (import ./packages-cli.nix)
+    (import ./scripts-wsl.nix)
   ];
 }
