@@ -41,7 +41,7 @@ wsl-build:
 	@sudo nixos-rebuild build --flake .#wsl
 
 wsl-build-prx:
-	@sudo -E nixos-rebuild build --flake .#wsl --option proxy http://127.0.0.1:7897
+	@sudo -E nixos-rebuild build --flake .#wsl --option proxy http://127.0.0.1:7890
 
 wsl-switch:
 	@sudo nixos-rebuild switch --flake .#wsl
