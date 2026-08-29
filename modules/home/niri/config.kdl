@@ -356,7 +356,7 @@ spawn-sh-at-startup "copyq --start-server"
 spawn-sh-at-startup "flatpak run com.jianguoyun.Nutstore" 
 //scratch workspace
 spawn-at-startup "clash-verge" 
-spawn-at-startup "easyeffects" 
+// spawn-at-startup "easyeffects" 
 //focus workspace 1(don't work)
 // spawn-sh-at-startup "niri msg action focus-workspace 1"
 
@@ -402,10 +402,10 @@ workspace "init3"
 workspace "init4"
 workspace "scratch"
 
-window-rule {
-    match at-startup=true app-id=r#"com.github.wwmm.easyeffects"#
-    open-on-workspace "scratch"
-}
+// window-rule {
+//     match at-startup=true app-id=r#"com.github.wwmm.easyeffects"#
+//     open-on-workspace "scratch"
+// }
 window-rule {
     match at-startup=true app-id=r#"Clash-verge"#
     open-on-workspace "scratch"

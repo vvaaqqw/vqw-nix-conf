@@ -143,6 +143,8 @@
       gcvi = "gocryptfs ~/Nutstore\\ Files/VI ~/VI";
       # discord
       discord = "vesktop --proxy-server=127.0.0.1:7890 --force-device-scale-factor=0.75 &";
+      # kimi-code
+      kimi-code = "nix run github:noosxe/kimi-code";
 
       # Nixos
       cdnix = "z /etc/nixos";

@@ -22,6 +22,9 @@
     pkgs.kdePackages.kimageformats
     pkgs.kdePackages.kdegraphics-thumbnailers
 
+    # citrix workspace
+    pkgs.citrix-workspace
+
     pkgs.ungoogled-chromium #chromium
     #inputs.nixos-conf-editor.packages.${system}.nixos-conf-editor
     #inputs.nix-software-center.packages.${system}.nix-software-center

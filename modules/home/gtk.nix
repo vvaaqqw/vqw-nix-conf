@@ -47,6 +47,7 @@
   };
 
   home.pointerCursor = {
+    enable = true;
     # name = "Bibata-Modern-Ice";
     name = "Bibata-Original-Classic";
     package = pkgs.bibata-cursors;

@@ -8,27 +8,27 @@
 {
   rime-ice = {
     pname = "rime-ice";
-    version = "4de928b0e4df019fb4e90097ab2999d36a0c1275";
+    version = "75e6572bebc05b49021e842949ce947882e3e4b2";
     src = fetchFromGitHub {
       owner = "iDvel";
       repo = "rime-ice";
-      rev = "4de928b0e4df019fb4e90097ab2999d36a0c1275";
+      rev = "75e6572bebc05b49021e842949ce947882e3e4b2";
       fetchSubmodules = false;
-      sha256 = "sha256-P/HzsqNOpifQMfD4sN/knvL4mbTVDGhvpUfXJhgvF9M=";
+      sha256 = "sha256-AyHB67oFxEW0Y2gc8XaYbkkZ2uRtQMKwft31of5uR8I=";
     };
-    date = "2026-05-02";
+    date = "2026-08-22";
   };
   vesktop-theme-system24 = {
     pname = "vesktop-theme-system24";
-    version = "19156ab05de9c9b9b398f506c866035e0e79288c";
+    version = "c4b24d84d9b0f4bf6a0eea6d5dc57f629ede2aef";
     src = fetchFromGitHub {
       owner = "refact0r";
       repo = "system24";
-      rev = "19156ab05de9c9b9b398f506c866035e0e79288c";
+      rev = "c4b24d84d9b0f4bf6a0eea6d5dc57f629ede2aef";
       fetchSubmodules = false;
-      sha256 = "sha256-Mzf6yHbbem8Wl1Bua3XFQHKGRq3uqfltrryvFNS9e1U=";
+      sha256 = "sha256-Ss46YtN0rs/usWqcnrX/h+MPslHb6TcHBScVkGoeHfc=";
     };
-    date = "2026-04-25";
+    date = "2026-08-16";
   };
   yazi-bookmarks = {
     pname = "yazi-bookmarks";
@@ -44,26 +44,26 @@
   };
   yazi-compress = {
     pname = "yazi-compress";
-    version = "46a6b9f02ff2f8aced466a1f01a3fe241f1cd45f";
+    version = "80e5268ec74c7ac17d4d739e13a9958cba4c70d3";
     src = fetchFromGitHub {
       owner = "KKV9";
       repo = "compress.yazi";
-      rev = "46a6b9f02ff2f8aced466a1f01a3fe241f1cd45f";
+      rev = "80e5268ec74c7ac17d4d739e13a9958cba4c70d3";
       fetchSubmodules = false;
-      sha256 = "sha256-Mby185FCJY6nqHcHDQu+D5SLk+wGcyeUHK8yAvrd4TM=";
+      sha256 = "sha256-9cdA8D/TtwHcLqrtoyIixA0YJmTs+c8FSNrjxp8CYI0=";
     };
-    date = "2026-03-15";
+    date = "2026-08-22";
   };
   yazi-plugins = {
     pname = "yazi-plugins";
-    version = "ac82af3e10f9a32cecd9f87ac64b3f9de7c7aea7";
+    version = "c591a36e7263e95497715d525e9c46c2f0a880ac";
     src = fetchFromGitHub {
       owner = "yazi-rs";
       repo = "plugins";
-      rev = "ac82af3e10f9a32cecd9f87ac64b3f9de7c7aea7";
+      rev = "c591a36e7263e95497715d525e9c46c2f0a880ac";
       fetchSubmodules = false;
-      sha256 = "sha256-svc7I2E+tVMEUWUvIS6i3oTGfLq13eaI61T0c1MQ8qQ=";
+      sha256 = "sha256-mWT0yF2iG9+gYEuNiffpM93POlBqY+QKdFh5jSAxYls=";
     };
-    date = "2026-04-23";
+    date = "2026-08-25";
   };
 }
