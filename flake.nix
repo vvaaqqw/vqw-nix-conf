@@ -19,6 +19,7 @@
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    kimi-code-nix.url = "github:jerryfound/kimi-code-nix";
     nixvim = {
       url = "github:nix-community/nixvim";
     };
@@ -81,6 +82,7 @@
     nix-flatpak,
     nixos-wsl,
     fenix,
+    kimi-code-nix,
     # vicinae,
     ...
   } @ inputs: let
@@ -125,7 +127,7 @@
             wsl.defaultUser = "${username}";
           }
           (import ./hosts/wsl)
-          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default];}
+          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default ];}
           nur.modules.nixos.default
         ];
         specialArgs = {
@@ -137,7 +139,7 @@
         inherit system;
         modules = [
           (import ./hosts/leshy)
-          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default];}
+          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default kimi-code-nix.overlays.default];}
           nix-flatpak.nixosModules.nix-flatpak
           # inputs.xremap-flake.nixosModules.default
           # Adds the NUR overlay
@@ -152,7 +154,7 @@
         inherit system;
         modules = [
           (import ./hosts/ghostrace)
-          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default];}
+          {nixpkgs.overlays = [selfPkgs.overlay fenix.overlays.default kimi-code-nix.overlays.default];}
           nix-flatpak.nixosModules.nix-flatpak
           # inputs.xremap-flake.nixosModules.default
           # Adds the NUR overlay

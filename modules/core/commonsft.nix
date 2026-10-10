@@ -28,5 +28,8 @@
     pkgs.ungoogled-chromium #chromium
     #inputs.nixos-conf-editor.packages.${system}.nixos-conf-editor
     #inputs.nix-software-center.packages.${system}.nix-software-center
+
+    # kimi-code
+    pkgs.kimi-code
   ];
 }

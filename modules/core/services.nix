@@ -9,6 +9,9 @@
     udisks2.enable = true;
     fstrim.enable = true;
     ##############################################
+    # 如意玲珑
+    linyaps.enable = true;
+    ##############################################
     flatpak = {
       enable = true;
       packages = [
@@ -21,7 +24,7 @@
           appId = "com.tencent.wemeet";
           origin = "flathub";
         }
-        "com.jianguoyun.Nutstore"
+        # "com.jianguoyun.Nutstore"
       ];
       update.auto = {
         enable = true;
