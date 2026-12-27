@@ -47,7 +47,8 @@
   environment.systemPackages = with pkgs; [
     networkmanagerapplet
     clash-nyanpasu # clash tauri gui
-    # clash-verge-rev # clash tauri gui #programs.clash-verge is recommanded
+    clashtui
+    #clash-verge-rev # 暂时没有了,说没有人维护了
     mihomo
     dbip-country-lite # error: 'clash-geoip' has been removed. Consider using 'dbip-country-lite' instead.
     v2rayn # past lives couldn't ever hold me down
@@ -55,10 +56,5 @@
     sing-box
     sing-geoip
   ];
-  programs.clash-verge = {
-    enable = true;
-    # tunMode = true;
-    # serviceMode = true;
-  };
   # services.resolved.enable = true; #tunmode
 }

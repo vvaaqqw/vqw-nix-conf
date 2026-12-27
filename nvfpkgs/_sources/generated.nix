@@ -8,27 +8,27 @@
 {
   rime-ice = {
     pname = "rime-ice";
-    version = "da1fbe602e38f26db846fa10120ee64c2b0324c0";
+    version = "1b6b7d8f02889df9a7fb17e6597bcb4b3835c8f9";
     src = fetchFromGitHub {
       owner = "iDvel";
       repo = "rime-ice";
-      rev = "da1fbe602e38f26db846fa10120ee64c2b0324c0";
+      rev = "1b6b7d8f02889df9a7fb17e6597bcb4b3835c8f9";
       fetchSubmodules = false;
-      sha256 = "sha256-IveGjHDllCPiRTItBl+fIlvNLnr3VRlnipnTY7e2jzM=";
+      sha256 = "sha256-JUNXD7Ln8ul8GjBjWc61DzkgSxX682Fd5am8Yr4yD/0=";
     };
-    date = "2026-10-05";
+    date = "2026-12-23";
   };
   vesktop-theme-system24 = {
     pname = "vesktop-theme-system24";
-    version = "372df5a862287504659077d05c8aa8419e7dae4f";
+    version = "90b6e64361983a0fa84e8602113e7825c7a1809a";
     src = fetchFromGitHub {
       owner = "refact0r";
       repo = "system24";
-      rev = "372df5a862287504659077d05c8aa8419e7dae4f";
+      rev = "90b6e64361983a0fa84e8602113e7825c7a1809a";
       fetchSubmodules = false;
-      sha256 = "sha256-vJ71igAXWJRzZWdN7JOnjQOSIbqIBQcVrZ4hwNgneHo=";
+      sha256 = "sha256-QUzarE3JelZfke9JE6A/sJAzDMiZyP1gfwXq+d4wB4U=";
     };
-    date = "2026-10-07";
+    date = "2026-12-21";
   };
   yazi-bookmarks = {
     pname = "yazi-bookmarks";
@@ -56,14 +56,14 @@
   };
   yazi-plugins = {
     pname = "yazi-plugins";
-    version = "6229767f7fef39a2a78f5cee9122cc4dfb43f327";
+    version = "67cefda7b8084fccc4ae13a1c0dc8c797aecfd94";
     src = fetchFromGitHub {
       owner = "yazi-rs";
       repo = "plugins";
-      rev = "6229767f7fef39a2a78f5cee9122cc4dfb43f327";
+      rev = "67cefda7b8084fccc4ae13a1c0dc8c797aecfd94";
       fetchSubmodules = false;
-      sha256 = "sha256-/BNGoWziHIZ9i+RoTWGq/q3ZowNCyHGBOWiz8v2/vOE=";
+      sha256 = "sha256-WYRPfkh0KQJ8Syew2OgF5nJtFs2Fa3jtXimrtcK6MjE=";
     };
-    date = "2026-10-02";
+    date = "2026-12-19";
   };
 }

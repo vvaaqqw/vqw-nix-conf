@@ -15,6 +15,8 @@
     pkgs.zip
     pkgs.htop
     pkgs.gocryptfs
+    pkgs.opencode
+    pkgs.deepseek-harness
     # pkgs.sirikali # gocrpyptfs gui front
   ];
 
