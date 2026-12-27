@@ -30,6 +30,6 @@
     #inputs.nix-software-center.packages.${system}.nix-software-center
 
     # kimi-code
-    pkgs.kimi-code
+    # pkgs.kimi-code
   ];
 }

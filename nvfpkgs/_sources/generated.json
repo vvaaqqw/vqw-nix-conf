@@ -1,7 +1,7 @@
 {
     "rime-ice": {
         "cargoLock": null,
-        "date": "2026-09-10",
+        "date": "2026-10-05",
         "extract": null,
         "name": "rime-ice",
         "passthru": null,
@@ -13,16 +13,16 @@
             "name": null,
             "owner": "iDvel",
             "repo": "rime-ice",
-            "rev": "859e3b5300e0ea01334a627b15db101e94312a75",
-            "sha256": "sha256-ZPIeDMgbe/syIDLR0gVkKbBKbq4QHaEDlqHp+Voc518=",
+            "rev": "da1fbe602e38f26db846fa10120ee64c2b0324c0",
+            "sha256": "sha256-IveGjHDllCPiRTItBl+fIlvNLnr3VRlnipnTY7e2jzM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "859e3b5300e0ea01334a627b15db101e94312a75"
+        "version": "da1fbe602e38f26db846fa10120ee64c2b0324c0"
     },
     "vesktop-theme-system24": {
         "cargoLock": null,
-        "date": "2026-08-31",
+        "date": "2026-10-07",
         "extract": null,
         "name": "vesktop-theme-system24",
         "passthru": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "refact0r",
             "repo": "system24",
-            "rev": "07760bedf8642698a4ab12ca4eb8a96ff31d91ea",
-            "sha256": "sha256-tOJuvXIfllWjG8CPNW5Ydt704q+tcmLhZAT/ligfsq4=",
+            "rev": "372df5a862287504659077d05c8aa8419e7dae4f",
+            "sha256": "sha256-vJ71igAXWJRzZWdN7JOnjQOSIbqIBQcVrZ4hwNgneHo=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "07760bedf8642698a4ab12ca4eb8a96ff31d91ea"
+        "version": "372df5a862287504659077d05c8aa8419e7dae4f"
     },
     "yazi-bookmarks": {
         "cargoLock": null,
@@ -85,7 +85,7 @@
     },
     "yazi-plugins": {
         "cargoLock": null,
-        "date": "2026-09-09",
+        "date": "2026-10-02",
         "extract": null,
         "name": "yazi-plugins",
         "passthru": null,
@@ -97,11 +97,11 @@
             "name": null,
             "owner": "yazi-rs",
             "repo": "plugins",
-            "rev": "58c4f4e2f4835cc9bf6751f39e3f7c574fc7f55a",
-            "sha256": "sha256-kwf9+KXOL5JXGDoEGdtwq+JujP8GVoOwDgz76FBM3xk=",
+            "rev": "6229767f7fef39a2a78f5cee9122cc4dfb43f327",
+            "sha256": "sha256-/BNGoWziHIZ9i+RoTWGq/q3ZowNCyHGBOWiz8v2/vOE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "58c4f4e2f4835cc9bf6751f39e3f7c574fc7f55a"
+        "version": "6229767f7fef39a2a78f5cee9122cc4dfb43f327"
     }
 }
